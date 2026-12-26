@@ -1,0 +1,230 @@
+.studio .bench {
+  margin-top: 20px;
+}
+.studio .tableScroll,
+.studio .scene {
+  overflow: auto;
+  max-width: 100%;
+  margin: 14px 0;
+}
+.studio .tableScroll {
+  border-radius: 10px;
+  border: 1px solid #dce5ef;
+}
+.studio .tableScroll table {
+  width: 100%;
+  font-size: 12px;
+  text-align: right;
+  border-collapse: collapse;
+  overflow-wrap: normal;
+}
+.studio .tableScroll :is(td, th) {
+  padding: 11px 9px;
+  border-bottom: 1px solid #e7edf4;
+  line-height: 1.4;
+}
+.studio .tableScroll :is(td, th):first-child {
+  text-align: left;
+  font-weight: 650;
+}
+.studio .tableScroll th {
+  font-weight: 600;
+  color: #486282;
+  background: #f2f6fc;
+}
+.studio .tableScroll td {
+  white-space: nowrap;
+}
+.studio .tableScroll td:first-child {
+  white-space: normal;
+  min-width: 93px;
+}
+.studio .tableScroll tr:last-child td {
+  border-bottom: none;
+  background: #edf9f6;
+}
+.studio .benchTable {
+  min-width: 715px;
+}
+.studio .benchTable tr:last-child td {
+  background: white;
+}
+.studio .advice {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border-radius: 10px;
+  background: #edf4ff;
+  padding: 14px;
+  margin: 14px 0;
+  color: #194780;
+}
+.studio .advice p,
+.studio .trace .frame p {
+  margin: 3px 0 0;
+  color: #415976;
+}
+.studio .trace .jump {
+  margin-top: 12px;
+}
+.studio .trace .frame {
+  background: #f1f5fa;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-top: 12px;
+  max-height: 126px;
+  overflow: auto;
+}
+.studio .trace .scene {
+  background:
+    radial-gradient(#cfe0ef 1px, transparent 1px) 0 0/18px 18px,
+    #f7faff;
+  border-radius: 10px;
+}
+.scene svg {
+  width: 100%;
+  max-height: 580px;
+}
+.studio .trace .controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 12px 0;
+}
+.studio .trace .controls input,
+.studio .curve input {
+  flex: 1;
+  min-width: 60px;
+  accent-color: #1d64cc;
+  padding: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.studio .trace .controls button {
+  padding: 9px;
+}
+.studio .trace .controls button:disabled {
+  opacity: 0.4;
+}
+.studio .keys {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: #43607e;
+  font-size: 12px;
+}
+.keys span:before {
+  content: '';
+  display: inline-block;
+  width: 19px;
+  vertical-align: middle;
+  margin-right: 6px;
+  border-top: 3px solid #195dce;
+}
+.keys span:nth-child(2):before {
+  border-top: 3px dashed #d04429;
+}
+.keys span:nth-child(3):before {
+  border: 0;
+  width: 11px;
+  height: 11px;
+  background: #ffd587;
+  border-radius: 50%;
+}
+.studio .metrics h2 {
+  font-size: 16px;
+}
+.studio .metrics .costBar {
+  height: 4px;
+  background: #3e87d3;
+  border-radius: 2px;
+  margin-top: 4px;
+  margin-left: auto;
+}
+.studio .curve {
+  background: #f7fafd;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 18px 0;
+}
+.curve > svg {
+  width: 100%;
+  font:
+    13px Inter,
+    sans-serif;
+  fill: #415878;
+}
+.curve circle {
+  cursor: pointer;
+}
+.studio .curve .tools {
+  justify-content: center;
+  color: #07695d;
+}
+.studio .netCanvas {
+  overflow: auto;
+}
+.studio .netCanvas svg.denseDiagram {
+  max-height: 690px;
+  min-width: 560px;
+}
+.studio .netCanvas svg.denseDiagram text {
+  font-size: 13px;
+}
+.studio .layout.analysis .column {
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  .studio .curve {
+    padding: 10px;
+  }
+  .studio .trace .controls button {
+    padding: 7px;
+  }
+  .studio .metrics .tableScroll td {
+    padding: 9px 6px;
+  }
+}
+@media print {
+  .studio .tableScroll {
+    overflow: visible;
+  }
+  .studio .curve input,
+  .studio .bench,
+  .studio .trace {
+    display: none;
+  }
+  .studio .curve,
+  .studio .metrics table {
+    break-inside: avoid;
+  }
+}
+
+.studio .layout:not(.home) .column {
+  grid-template-columns: minmax(0, 1fr);
+}
+.studio .column > *,
+.studio .trace,
+.studio .metrics,
+.studio .report,
+.studio .bench {
+  min-width: 0;
+}
+.studio .netCanvas .denseDiagram {
+  min-width: 0;
+}
+@media (min-width: 941px) {
+  .studio .scene > svg {
+    min-width: 0 !important;
+  }
+  .studio .netCanvas svg.denseDiagram {
+    min-width: 0;
+  }
+}
+.studio .cases {
+  margin-top: 18px;
+}
+.netCanvas g:hover path:last-of-type {
+  stroke: #0c877c;
+  stroke-width: 5;
+}

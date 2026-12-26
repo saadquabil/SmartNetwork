@@ -1,0 +1,7 @@
+{
+ "name":"Deux goulots en série",
+ "sites":[{"id":"A","name":"Entrée"},{"id":"B","name":"Relais"},{"id":"C","name":"Sortie"}],
+ "links":[{"source":"A","target":"B","latency_ms":1,"cost_dh":100,"capacity_mbps":5},{"source":"B","target":"C","latency_ms":1,"cost_dh":100,"capacity_mbps":5}],
+ "capacity_budget_dh":12000,
+ "offers":[{"source":"A","target":"B","price_dh":6000,"extra_mbps":4},{"source":"B","target":"C","price_dh":6000,"extra_mbps":4}]
+}

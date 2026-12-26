@@ -1,0 +1,181 @@
+{
+  "name": "Corridor simulé · 10 sites",
+  "sites": [
+    {
+      "id": "0",
+      "name": "Relais 0",
+      "latitude": 33.65,
+      "longitude": -7.72
+    },
+    {
+      "id": "1",
+      "name": "Relais 1",
+      "latitude": 33.65,
+      "longitude": -7.692
+    },
+    {
+      "id": "2",
+      "name": "Relais 2",
+      "latitude": 33.65,
+      "longitude": -7.664
+    },
+    {
+      "id": "3",
+      "name": "Relais 3",
+      "latitude": 33.65,
+      "longitude": -7.636
+    },
+    {
+      "id": "4",
+      "name": "Relais 4",
+      "latitude": 33.65,
+      "longitude": -7.608
+    },
+    {
+      "id": "5",
+      "name": "Relais 5",
+      "latitude": 33.626999999999995,
+      "longitude": -7.608
+    },
+    {
+      "id": "6",
+      "name": "Relais 6",
+      "latitude": 33.626999999999995,
+      "longitude": -7.636
+    },
+    {
+      "id": "7",
+      "name": "Relais 7",
+      "latitude": 33.626999999999995,
+      "longitude": -7.664
+    },
+    {
+      "id": "8",
+      "name": "Relais 8",
+      "latitude": 33.626999999999995,
+      "longitude": -7.692
+    },
+    {
+      "id": "9",
+      "name": "Relais 9",
+      "latitude": 33.626999999999995,
+      "longitude": -7.72
+    }
+  ],
+  "links": [
+    {
+      "source": "0",
+      "target": "1",
+      "cost_dh": 1800,
+      "latency_ms": 1.0,
+      "capacity_mbps": 5
+    },
+    {
+      "source": "1",
+      "target": "2",
+      "cost_dh": 1900,
+      "latency_ms": 1.0,
+      "capacity_mbps": 24
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "cost_dh": 2000,
+      "latency_ms": 1.0,
+      "capacity_mbps": 24
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "cost_dh": 2100,
+      "latency_ms": 1.0,
+      "capacity_mbps": 24
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "cost_dh": 2200,
+      "latency_ms": 1.0,
+      "capacity_mbps": 24
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "cost_dh": 1800,
+      "latency_ms": 1.0,
+      "capacity_mbps": 24
+    },
+    {
+      "source": "6",
+      "target": "7",
+      "cost_dh": 1900,
+      "latency_ms": 1.0,
+      "capacity_mbps": 24
+    },
+    {
+      "source": "7",
+      "target": "8",
+      "cost_dh": 2000,
+      "latency_ms": 1.0,
+      "capacity_mbps": 24
+    },
+    {
+      "source": "8",
+      "target": "9",
+      "cost_dh": 2100,
+      "latency_ms": 1.0,
+      "capacity_mbps": 5
+    },
+    {
+      "source": "0",
+      "target": "5",
+      "cost_dh": 12000,
+      "latency_ms": 8.0,
+      "capacity_mbps": 2
+    },
+    {
+      "source": "4",
+      "target": "9",
+      "cost_dh": 12000,
+      "latency_ms": 8.0,
+      "capacity_mbps": 2
+    },
+    {
+      "source": "1",
+      "target": "8",
+      "cost_dh": 13000,
+      "latency_ms": 10.0,
+      "capacity_mbps": 2
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "cost_dh": 9000,
+      "latency_ms": 5.0,
+      "capacity_mbps": 2
+    },
+    {
+      "source": "6",
+      "target": "8",
+      "cost_dh": 9500,
+      "latency_ms": 5.0,
+      "capacity_mbps": 2
+    }
+  ],
+  "offers": [
+    {
+      "source": "0",
+      "target": "1",
+      "price_dh": 6000,
+      "extra_mbps": 4
+    },
+    {
+      "source": "8",
+      "target": "9",
+      "price_dh": 6000,
+      "extra_mbps": 4
+    }
+  ],
+  "resilience_budget_dh": 24000,
+  "capacity_budget_dh": 12000
+}

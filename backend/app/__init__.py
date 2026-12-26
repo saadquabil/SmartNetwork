@@ -1,0 +1,1 @@
+"""SmartNetwork : API locale."""

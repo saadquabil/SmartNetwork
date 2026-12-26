@@ -1,0 +1,127 @@
+{
+  "name": "Tanger – Casablanca",
+  "sites": [
+    {
+      "id": "A",
+      "name": "Tanger",
+      "latitude": 35.76,
+      "longitude": -5.83
+    },
+    {
+      "id": "B",
+      "name": "Kénitra",
+      "latitude": 34.26,
+      "longitude": -6.58
+    },
+    {
+      "id": "C",
+      "name": "Rabat",
+      "latitude": 34.02,
+      "longitude": -6.84
+    },
+    {
+      "id": "D",
+      "name": "Mohammedia",
+      "latitude": 33.69,
+      "longitude": -7.39
+    },
+    {
+      "id": "E",
+      "name": "Casablanca",
+      "latitude": 33.57,
+      "longitude": -7.59
+    }
+  ],
+  "links": [
+    {
+      "source": "A",
+      "target": "B",
+      "cost_dh": 10000,
+      "latency_ms": 2,
+      "capacity_mbps": 5
+    },
+    {
+      "source": "B",
+      "target": "C",
+      "cost_dh": 12000,
+      "latency_ms": 2,
+      "capacity_mbps": 5
+    },
+    {
+      "source": "C",
+      "target": "D",
+      "cost_dh": 9000,
+      "latency_ms": 2,
+      "capacity_mbps": 10
+    },
+    {
+      "source": "D",
+      "target": "E",
+      "cost_dh": 11000,
+      "latency_ms": 2,
+      "capacity_mbps": 10
+    },
+    {
+      "source": "A",
+      "target": "C",
+      "cost_dh": 15000,
+      "latency_ms": 6,
+      "capacity_mbps": 6
+    },
+    {
+      "source": "B",
+      "target": "D",
+      "cost_dh": 14000,
+      "latency_ms": 6,
+      "capacity_mbps": 6
+    },
+    {
+      "source": "C",
+      "target": "E",
+      "cost_dh": 15000,
+      "latency_ms": 6,
+      "capacity_mbps": 6
+    },
+    {
+      "source": "A",
+      "target": "E",
+      "cost_dh": 24000,
+      "latency_ms": 11,
+      "capacity_mbps": 3
+    }
+  ],
+  "resilience_budget_dh": 24000,
+  "capacity_budget_dh": 12000,
+  "offers": [
+    {
+      "source": "A",
+      "target": "B",
+      "price_dh": 6000,
+      "extra_mbps": 4
+    },
+    {
+      "source": "B",
+      "target": "C",
+      "price_dh": 6000,
+      "extra_mbps": 4
+    },
+    {
+      "source": "C",
+      "target": "D",
+      "price_dh": 6000,
+      "extra_mbps": 4
+    },
+    {
+      "source": "D",
+      "target": "E",
+      "price_dh": 6000,
+      "extra_mbps": 4
+    },
+    {
+      "source": "A",
+      "target": "E",
+      "price_dh": 10000,
+      "extra_mbps": 2
+    }
+  ]
+}

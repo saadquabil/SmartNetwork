@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+data/*.sqlite*
+frontend/public/vendor/
+
+# Supports de répétition conservés en local
+/SmartNetwork-Guide-de-repetition.docx
+/SmartNetwork-Soutenance.pptx
+~$*.docx
+~$*.pptx

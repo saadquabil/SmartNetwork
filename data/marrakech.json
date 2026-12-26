@@ -1,0 +1,106 @@
+{
+  "name": "Tanger – Marrakech",
+  "sites": [
+    {
+      "id": "A",
+      "name": "Tanger",
+      "latitude": 35.76,
+      "longitude": -5.83
+    },
+    {
+      "id": "B",
+      "name": "Kénitra",
+      "latitude": 34.26,
+      "longitude": -6.58
+    },
+    {
+      "id": "C",
+      "name": "Rabat",
+      "latitude": 34.02,
+      "longitude": -6.84
+    },
+    {
+      "id": "D",
+      "name": "Mohammedia",
+      "latitude": 33.69,
+      "longitude": -7.39
+    },
+    {
+      "id": "E",
+      "name": "Casablanca",
+      "latitude": 33.57,
+      "longitude": -7.59
+    },
+    {
+      "id": "F",
+      "name": "Marrakech",
+      "latitude": 31.63,
+      "longitude": -8.0
+    }
+  ],
+  "links": [
+    {
+      "source": "A",
+      "target": "B",
+      "cost_dh": 10000,
+      "latency_ms": 2,
+      "capacity_mbps": 100
+    },
+    {
+      "source": "A",
+      "target": "C",
+      "cost_dh": 18000,
+      "latency_ms": 5,
+      "capacity_mbps": 200
+    },
+    {
+      "source": "B",
+      "target": "C",
+      "cost_dh": 8000,
+      "latency_ms": 1,
+      "capacity_mbps": 150
+    },
+    {
+      "source": "B",
+      "target": "D",
+      "cost_dh": 15000,
+      "latency_ms": 4,
+      "capacity_mbps": 120
+    },
+    {
+      "source": "C",
+      "target": "D",
+      "cost_dh": 12000,
+      "latency_ms": 2,
+      "capacity_mbps": 100
+    },
+    {
+      "source": "C",
+      "target": "E",
+      "cost_dh": 16000,
+      "latency_ms": 4,
+      "capacity_mbps": 150
+    },
+    {
+      "source": "D",
+      "target": "E",
+      "cost_dh": 9000,
+      "latency_ms": 1,
+      "capacity_mbps": 200
+    },
+    {
+      "source": "D",
+      "target": "F",
+      "cost_dh": 22000,
+      "latency_ms": 6,
+      "capacity_mbps": 150
+    },
+    {
+      "source": "E",
+      "target": "F",
+      "cost_dh": 20000,
+      "latency_ms": 5,
+      "capacity_mbps": 100
+    }
+  ]
+}

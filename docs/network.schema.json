@@ -1,0 +1,187 @@
+{
+  "$defs": {
+    "Link": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "pattern": "^[A-Za-z0-9_-]{1,24}$",
+          "title": "Source",
+          "type": "string"
+        },
+        "target": {
+          "pattern": "^[A-Za-z0-9_-]{1,24}$",
+          "title": "Target",
+          "type": "string"
+        },
+        "cost_dh": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000000,
+          "title": "Cost Dh",
+          "type": "integer"
+        },
+        "latency_ms": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000,
+          "title": "Latency Ms",
+          "type": "number"
+        },
+        "capacity_mbps": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000000,
+          "title": "Capacity Mbps",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "source",
+        "target",
+        "cost_dh",
+        "latency_ms",
+        "capacity_mbps"
+      ],
+      "title": "Link",
+      "type": "object"
+    },
+    "Offer": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "pattern": "^[A-Za-z0-9_-]{1,24}$",
+          "title": "Source",
+          "type": "string"
+        },
+        "target": {
+          "pattern": "^[A-Za-z0-9_-]{1,24}$",
+          "title": "Target",
+          "type": "string"
+        },
+        "price_dh": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000000,
+          "title": "Price Dh",
+          "type": "integer"
+        },
+        "extra_mbps": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000000,
+          "title": "Extra Mbps",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "source",
+        "target",
+        "price_dh",
+        "extra_mbps"
+      ],
+      "title": "Offer",
+      "type": "object"
+    },
+    "Site": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[A-Za-z0-9_-]{1,24}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "latitude": {
+          "anyOf": [
+            {
+              "maximum": 90,
+              "minimum": -90,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Latitude"
+        },
+        "longitude": {
+          "anyOf": [
+            {
+              "maximum": 180,
+              "minimum": -180,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Longitude"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "title": "Site",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "maxLength": 64,
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "sites": {
+      "items": {
+        "$ref": "#/$defs/Site"
+      },
+      "maxItems": 100,
+      "minItems": 2,
+      "title": "Sites",
+      "type": "array"
+    },
+    "links": {
+      "items": {
+        "$ref": "#/$defs/Link"
+      },
+      "maxItems": 400,
+      "minItems": 1,
+      "title": "Links",
+      "type": "array"
+    },
+    "offers": {
+      "items": {
+        "$ref": "#/$defs/Offer"
+      },
+      "maxItems": 400,
+      "title": "Offers",
+      "type": "array"
+    },
+    "resilience_budget_dh": {
+      "default": 0,
+      "maximum": 1000000000000,
+      "minimum": 0,
+      "title": "Resilience Budget Dh",
+      "type": "integer"
+    },
+    "capacity_budget_dh": {
+      "default": 0,
+      "maximum": 1000000000000,
+      "minimum": 0,
+      "title": "Capacity Budget Dh",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "name",
+    "sites",
+    "links"
+  ],
+  "title": "Network",
+  "type": "object"
+}
